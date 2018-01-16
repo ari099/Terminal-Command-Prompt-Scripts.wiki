@@ -1,0 +1,2 @@
+# Welcome to the Terminal-Command-Prompt-Scripts wiki!
+This is a repository of scripts I have written myself that I have found to be rather useful, so I decided to share  them with others so that perhaps they might be useful to them as well. Hope it helps!
